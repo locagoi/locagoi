@@ -3,7 +3,7 @@
 Founder of [CegTec](https://www.cegtec.net), Hamburg.
 We build go to market infrastructure and **GTM GOAT**, a self learning GTM operating system: every reply flows back into the system and makes the next campaign better.
 
-I open source what we run ourselves: 59 skills in 5 repos.
+I open source what we run ourselves: 60 skills in 5 repos.
 
 ## Skills by topic
 
@@ -27,6 +27,7 @@ Find what buyers ask AI engines, check whether you are cited, write the page tha
 | Measure | [scan](https://github.com/locagoi/ai-search-loop/blob/main/skills/scan.md) · [ai-visibility](https://github.com/locagoi/ai-search-loop/blob/main/skills/ai-visibility.md) · [ki-sichtbarkeit-messen](https://github.com/locagoi/agent-org-loop/blob/main/.claude/skills/ki-sichtbarkeit-messen/SKILL.md) |
 | Find demand | [demand](https://github.com/locagoi/ai-search-loop/blob/main/skills/demand.md) · [ideation](https://github.com/locagoi/ai-search-loop/blob/main/skills/ideation.md) |
 | Write | [geo](https://github.com/locagoi/ai-search-loop/blob/main/skills/geo.md) · [longtail](https://github.com/locagoi/ai-search-loop/blob/main/skills/longtail.md) · [seo-geo-artikel](https://github.com/locagoi/agent-org-loop/blob/main/.claude/skills/seo-geo-artikel/SKILL.md) · [pipeline](https://github.com/locagoi/ai-search-loop/blob/main/skills/pipeline.md) |
+| Learn | [geo-optimize](https://github.com/locagoi/ai-search-loop/blob/main/skills/geo-optimize.md) |
 
 ### 📨 Outbound
 From empty workspace to reviewed sends, then measure and rebuild.
@@ -34,10 +35,10 @@ From empty workspace to reviewed sends, then measure and rebuild.
 | Step | Skills |
 |---|---|
 | Start | [gtm-quickstart](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/gtm-quickstart/SKILL.md) · [setup](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/setup/SKILL.md) · [health-check](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/health-check/SKILL.md) |
-| Plan | [outbound-playbook](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/outbound-playbook/SKILL.md) · [plays](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/plays/SKILL.md) · [draft-gtm-play](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/draft-gtm-play/SKILL.md) · [validate-gtm-theses](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/validate-gtm-theses/SKILL.md) · [signal-page](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/signal-page/SKILL.md) |
+| Plan | [outbound-playbook](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/outbound-playbook/SKILL.md) · [plays](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/plays/SKILL.md) · [draft-gtm-play](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/draft-gtm-play/SKILL.md) · [validate-gtm-theses](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/validate-gtm-theses/SKILL.md) · [signal-page](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/signal-page/SKILL.md) · [wissen-from-evidence](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/wissen-from-evidence/SKILL.md) |
 | Data | [sourcing-topup](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/sourcing-topup/SKILL.md) · [organize-table](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/organize-table/SKILL.md) |
 | Send | [sequences](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/sequences/SKILL.md) · [enroll-outreach](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/enroll-outreach/SKILL.md) · [deliverability](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/deliverability/SKILL.md) · [kaltakquise-entwurf](https://github.com/locagoi/agent-org-loop/blob/main/.claude/skills/kaltakquise-entwurf/SKILL.md) |
-| Learn | [reply-triage](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/reply-triage/SKILL.md) · [optimize-outreach](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/optimize-outreach/SKILL.md) · [playbook-from-winners](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/playbook-from-winners/SKILL.md) · [closed-loop](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/closed-loop/SKILL.md) |
+| Learn | [reply-triage](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/reply-triage/SKILL.md) · [optimize-outreach](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/optimize-outreach/SKILL.md) · [playbook-from-winners](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/playbook-from-winners/SKILL.md) · [campaign-diagnosis](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/campaign-diagnosis/SKILL.md) · [closed-loop](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/closed-loop/SKILL.md) |
 | Automate | [build-gtm-workflow](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/build-gtm-workflow/SKILL.md) · [agents-loops-goals](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/agents-loops-goals/SKILL.md) · [gtm-handoffs](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/gtm-handoffs/SKILL.md) · [gtm-operate](https://github.com/locagoi/gtm-agent-plugins/blob/main/gtm/skills/gtm-operate/SKILL.md) |
 
 ### 🧭 Research and lead data
@@ -76,7 +77,7 @@ From reply to signed deal.
 | Repo | What it is |
 |---|---|
 | [agent-org-loop](https://github.com/locagoi/agent-org-loop) | **Start here.** Master agent that runs the full go to market with 5 teams and 21 specialists |
-| [gtm-agent-plugins](https://github.com/locagoi/gtm-agent-plugins) | Outbound: MCP server plus 22 skills |
+| [gtm-agent-plugins](https://github.com/locagoi/gtm-agent-plugins) | Outbound: MCP server plus 23 skills |
 | [ai-search-loop](https://github.com/locagoi/ai-search-loop) | SEO, GEO and AI search: a weekly loop |
 | [research-agent-plugin](https://github.com/cegtec/research-agent-plugin) | Research and lead data as a Claude Code plugin |
 | [agent-friendly-website-starter](https://github.com/locagoi/agent-friendly-website-starter) | Website: Astro and Tailwind starter that agents can edit |
