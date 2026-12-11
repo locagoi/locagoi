@@ -3,7 +3,7 @@
 Founder of [CegTec](https://www.cegtec.net), Hamburg.
 We build go to market infrastructure and **GTM GOAT**, a self learning GTM operating system: every reply flows back into the system and makes the next campaign better.
 
-I open source what we run ourselves: 60 skills in 5 repos.
+I open source what we run ourselves: 69 skills in 6 repos.
 
 ## Start here
 
@@ -22,6 +22,16 @@ Start here. One master agent takes a goal, splits it into orders and leads five 
 | Run | [morning-briefing](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/morning-briefing/SKILL.md) · [delegate](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/delegate/SKILL.md) · [health-check](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/health-check/SKILL.md) |
 | Improve | [feedback-loop](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/feedback-loop/SKILL.md) · [score-result](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/score-result/SKILL.md) · [self-check](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/self-check/SKILL.md) |
 | Safety | [review-before-merge](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/review-before-merge/SKILL.md) · [security-gate](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/security-gate/SKILL.md) |
+
+### 🎯 GTM strategy
+Positioning, offer and ICP from your own evidence: won and lost deals, positive replies, loss reasons.
+
+| Step | Skills |
+|---|---|
+| Position | [positioning](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/positioning/SKILL.md) · [offer](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/offer/SKILL.md) · [roi-break-even](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/roi-break-even/SKILL.md) |
+| Target | [icp-from-won-deals](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/icp-from-won-deals/SKILL.md) · [persona](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/persona/SKILL.md) · [buying-signals](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/buying-signals/SKILL.md) |
+| Message | [messaging-angles](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/messaging-angles/SKILL.md) · [lead-magnets](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/lead-magnets/SKILL.md) |
+| Learn | [hypothesis-testing](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/hypothesis-testing/SKILL.md) · [plays](https://github.com/locagoi/gtm-strategy-skills/tree/main/plays) |
 
 ### 🔎 SEO, GEO and AI search
 Find what buyers ask AI engines, check whether you are cited, write the page that closes the gap.
@@ -81,6 +91,7 @@ From reply to signed deal.
 | Repo | What it is |
 |---|---|
 | [gtm-agent-team](https://github.com/locagoi/gtm-agent-team) | **Start here.** Master agent that runs the full go to market with 5 teams and 21 specialists |
+| [gtm-strategy-skills](https://github.com/locagoi/gtm-strategy-skills) | Strategy: positioning, offer, ICP, signals, lead magnets and a plays library |
 | [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) | Outbound: MCP server plus 23 skills |
 | [ai-search-skills](https://github.com/locagoi/ai-search-skills) | SEO, GEO and AI search: a weekly loop |
 | [lead-research-skills](https://github.com/cegtec/lead-research-skills) | Research and lead data as a Claude Code plugin |
