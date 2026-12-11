@@ -3,7 +3,7 @@
 Founder of [CegTec](https://www.cegtec.net), Hamburg.
 We build go to market infrastructure and **GTM GOAT**, a self learning GTM operating system: every reply flows back into the system and makes the next campaign better.
 
-I open source what we run ourselves: 94 skills in 8 repos.
+I open source what we run ourselves: 120 skills in 8 repos, plus 10 product modules.
 
 ## Start here
 
@@ -64,6 +64,7 @@ From empty workspace to reviewed sends, then measure and rebuild.
 | Send | [sequences](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/sequences/SKILL.md) · [enroll-outreach](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/enroll-outreach/SKILL.md) · [deliverability](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/deliverability/SKILL.md) · [cold-outreach-draft](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/cold-outreach-draft/SKILL.md) |
 | Learn | [reply-triage](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/reply-triage/SKILL.md) · [optimize-outreach](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/optimize-outreach/SKILL.md) · [playbook-from-winners](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/playbook-from-winners/SKILL.md) · [campaign-diagnosis](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/campaign-diagnosis/SKILL.md) · [closed-loop](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/closed-loop/SKILL.md) |
 | Automate | [build-gtm-workflow](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/build-gtm-workflow/SKILL.md) · [agents-loops-goals](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/agents-loops-goals/SKILL.md) · [gtm-handoffs](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/gtm-handoffs/SKILL.md) · [gtm-operate](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/skills/gtm-operate/SKILL.md) |
+| Plays (GTM GOAT) | [10 modules](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/modules) · [26 plays composed from them](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays), mirrored weekly from the product catalog |
 
 ### 🧭 Research and lead data
 Company lists, market counts, enrichment and qualification for B2B sales.
@@ -106,7 +107,7 @@ From reply to signed deal.
 |---|---|
 | [gtm-agent-team](https://github.com/locagoi/gtm-agent-team) | **Start here.** Master agent that runs the full go to market with 5 teams and 21 specialists |
 | [gtm-strategy-skills](https://github.com/locagoi/gtm-strategy-skills) | Strategy: positioning, offer, ICP, signals, lead magnets and a plays library |
-| [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) | Outbound: MCP server plus 23 skills |
+| [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) | Outbound: MCP server, 23 skills, 10 modules and 26 plays from the GTM GOAT catalog |
 | [b2b-sales-skills](https://github.com/locagoi/b2b-sales-skills) | Sales: from positive reply to signed deal, plus objections guide |
 | [linkedin-content-skills](https://github.com/locagoi/linkedin-content-skills) | LinkedIn: voice, posts, comments, analytics and a graphic renderer |
 | [ai-search-skills](https://github.com/locagoi/ai-search-skills) | SEO, GEO and AI search: a weekly loop |
