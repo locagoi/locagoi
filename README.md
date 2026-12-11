@@ -3,7 +3,7 @@
 Founder of [CegTec](https://www.cegtec.net), Hamburg.
 We build go to market infrastructure and **GTM GOAT**, a self learning GTM operating system: every reply flows back into the system and makes the next campaign better.
 
-I open source what we run ourselves: 69 skills in 6 repos.
+I open source what we run ourselves: 82 skills in 7 repos.
 
 ## Start here
 
@@ -32,6 +32,16 @@ Positioning, offer and ICP from your own evidence: won and lost deals, positive 
 | Target | [icp-from-won-deals](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/icp-from-won-deals/SKILL.md) · [persona](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/persona/SKILL.md) · [buying-signals](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/buying-signals/SKILL.md) |
 | Message | [messaging-angles](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/messaging-angles/SKILL.md) · [lead-magnets](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/lead-magnets/SKILL.md) |
 | Learn | [hypothesis-testing](https://github.com/locagoi/gtm-strategy-skills/blob/main/skills/hypothesis-testing/SKILL.md) · [plays](https://github.com/locagoi/gtm-strategy-skills/tree/main/plays) |
+
+### 🤝 B2B sales
+From the first positive reply to the signed deal, with an objections guide and a weekly pipeline loop.
+
+| Step | Skills |
+|---|---|
+| Reply | [positive-reply](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/positive-reply/SKILL.md) · [inbound-qualification](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/inbound-qualification/SKILL.md) |
+| Discover | [discovery-prep](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/discovery-prep/SKILL.md) · [discovery-follow-up](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/discovery-follow-up/SKILL.md) · [demo-follow-up](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/demo-follow-up/SKILL.md) |
+| Close | [proposal-deck](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/proposal-deck/SKILL.md) · [closing-prep](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/closing-prep/SKILL.md) · [closing-follow-up](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/closing-follow-up/SKILL.md) · [objections](https://github.com/locagoi/b2b-sales-skills/blob/main/objections/README.md) |
+| Learn | [deal-follow-up](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/deal-follow-up/SKILL.md) · [pipeline-review](https://github.com/locagoi/b2b-sales-skills/blob/main/skills/pipeline-review/SKILL.md) |
 
 ### 🔎 SEO, GEO and AI search
 Find what buyers ask AI engines, check whether you are cited, write the page that closes the gap.
@@ -93,6 +103,7 @@ From reply to signed deal.
 | [gtm-agent-team](https://github.com/locagoi/gtm-agent-team) | **Start here.** Master agent that runs the full go to market with 5 teams and 21 specialists |
 | [gtm-strategy-skills](https://github.com/locagoi/gtm-strategy-skills) | Strategy: positioning, offer, ICP, signals, lead magnets and a plays library |
 | [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) | Outbound: MCP server plus 23 skills |
+| [b2b-sales-skills](https://github.com/locagoi/b2b-sales-skills) | Sales: from positive reply to signed deal, plus objections guide |
 | [ai-search-skills](https://github.com/locagoi/ai-search-skills) | SEO, GEO and AI search: a weekly loop |
 | [lead-research-skills](https://github.com/cegtec/lead-research-skills) | Research and lead data as a Claude Code plugin |
 | [agent-friendly-website](https://github.com/locagoi/agent-friendly-website) | Website: Astro and Tailwind starter that agents can edit |
