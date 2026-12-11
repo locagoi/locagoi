@@ -3,7 +3,7 @@
 Founder of [CegTec](https://www.cegtec.net), Hamburg.
 We build go to market infrastructure and **GTM GOAT**, a self learning GTM operating system: every reply flows back into the system and makes the next campaign better.
 
-I open source what we run ourselves: 82 skills in 7 repos.
+I open source what we run ourselves: 94 skills in 8 repos.
 
 ## Start here
 
@@ -85,7 +85,11 @@ Posts that start conversations.
 
 | Step | Skills |
 |---|---|
-| Write | [linkedin-post](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/linkedin-post/SKILL.md) |
+| Plan | [voice-profile](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/voice-profile/SKILL.md) · [ideate](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/ideate/SKILL.md) · [hooks](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/hooks/SKILL.md) |
+| Write | [write-post](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/write-post/SKILL.md) · [repurpose](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/repurpose/SKILL.md) · [linkedin-post](https://github.com/locagoi/gtm-agent-team/blob/main/.claude/skills/linkedin-post/SKILL.md) |
+| Design | [graphic-build](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/graphic-build/SKILL.md) · [news-graphic](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/news-graphic/SKILL.md) · [renderer](https://github.com/locagoi/linkedin-content-skills/tree/main/design) |
+| Engage | [comments](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/comments/SKILL.md) · [schedule-post](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/schedule-post/SKILL.md) |
+| Learn | [analyze](https://github.com/locagoi/linkedin-content-skills/blob/main/skills/analyze/SKILL.md) |
 
 ### 🤝 Sales
 From reply to signed deal.
@@ -104,6 +108,7 @@ From reply to signed deal.
 | [gtm-strategy-skills](https://github.com/locagoi/gtm-strategy-skills) | Strategy: positioning, offer, ICP, signals, lead magnets and a plays library |
 | [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) | Outbound: MCP server plus 23 skills |
 | [b2b-sales-skills](https://github.com/locagoi/b2b-sales-skills) | Sales: from positive reply to signed deal, plus objections guide |
+| [linkedin-content-skills](https://github.com/locagoi/linkedin-content-skills) | LinkedIn: voice, posts, comments, analytics and a graphic renderer |
 | [ai-search-skills](https://github.com/locagoi/ai-search-skills) | SEO, GEO and AI search: a weekly loop |
 | [lead-research-skills](https://github.com/cegtec/lead-research-skills) | Research and lead data as a Claude Code plugin |
 | [agent-friendly-website](https://github.com/locagoi/agent-friendly-website) | Website: Astro and Tailwind starter that agents can edit |
