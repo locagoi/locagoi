@@ -117,7 +117,7 @@ From reply to signed deal.
 ## How we build
 
 **Plan backwards.** A campaign starts from the goal: this many qualified conversations need this many contacts.
-**Agents execute, humans approve.** Nothing goes out without a human release.
+**Agents execute, humans decide.** In GTM GOAT, campaigns the agent creates start as drafts. For each campaign you can require new contacts to wait for your approval.
 **Learn only with evidence.** What works becomes a rule, what does not gets stopped.
 
 ## Contact
